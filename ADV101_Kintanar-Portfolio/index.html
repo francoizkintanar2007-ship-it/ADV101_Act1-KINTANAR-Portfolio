@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Francoiz Davey Kintanar">
+  <title>Francoiz Davey Kintanar | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="logo" href="#home" aria-label="Francoiz Davey Kintanar - Home">FDK<span>.</span></a>
+    <button class="menu-button" type="button" aria-label="Toggle navigation" aria-controls="nav-links" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-index">01</div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Portfolio / 2026</p>
+        <h1>Francoiz Davey<br><em>Kintanar</em></h1>
+        <p class="hero-role">BSIT Student · Holy Cross of Davao College</p>
+        <p class="hero-location">Based in Davao City, Philippines</p>
+      </div>
+
+      <div class="hero-portrait">
+        <img src="profile.jpg" alt="Portrait of Francoiz Davey Kintanar">
+        <p>Profile / 2026</p>
+      </div>
+
+      <div class="hero-side">Hello, I’m Francoiz</div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-label">
+        <span>02</span>
+        <p>About me</p>
+      </div>
+
+      <div class="about-grid">
+        <h2>I’m learning to make<br>useful things, <em>one project at a time.</em></h2>
+        <div class="about-copy">
+          <p>I’m a BSIT student at Holy Cross of Davao College who enjoys web development and digital design. I like understanding how things work, fixing what doesn’t, and creating simple experiences that feel easy to use.</p>
+
+          <div class="skills" aria-label="Skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>UI Design</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-label">
+        <span>03</span>
+        <p>Selected work</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-number">01</div>
+          <div class="project-preview preview-one">
+            <img class="project-image" src="projects/nekowatch.png" alt="NEKOWATCH anime streaming dashboard">
+          </div>
+          <div class="project-info">
+            <h3>NEKOWATCH</h3>
+            <p>Web Design / 2026</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-number">02</div>
+          <div class="project-preview preview-two">
+            <img class="project-image" src="projects/hcdc-geo-cross.png" alt="HCDC Geo-Cross campus guessing game">
+          </div>
+          <div class="project-info">
+            <h3>HCDC Geo-Cross</h3>
+            <p>Web Development / 2026</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resume" id="resume">
+      <div class="section-label">
+        <span>04</span>
+        <p>Resume</p>
+      </div>
+
+      <div class="resume-grid">
+        <div class="resume-copy">
+          <p class="resume-kicker">Curriculum vitae</p>
+          <h2>My experience,<br><em>at a glance.</em></h2>
+          <p>A simple overview of my education, personal information, objective, and skills.</p>
+          <a class="resume-download" href="Francoiz_Davey_Kintanar_Resume.pdf" download>
+            Download resume PDF
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <a class="resume-preview" href="Francoiz_Davey_Kintanar_Resume.pdf" target="_blank" rel="noopener" aria-label="Open resume PDF">
+          <img src="resume-preview.svg" alt="Resume preview for Francoiz Davey F. Kintanar">
+        </a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-label">
+        <span>05</span>
+        <p>Contact</p>
+      </div>
+
+      <div class="contact-grid">
+        <h2>Have an idea?<br><em>Let’s talk.</em></h2>
+        <div class="contact-details">
+          <div>
+            <span>Email</span>
+            <a href="mailto:francoizdavey.kintanar@hcdc.edu.ph">
+              <strong>francoizdavey.kintanar@hcdc.edu.ph</strong>
+            </a>
+          </div>
+          <div>
+            <span>Phone</span>
+            <a href="tel:+639306224343">
+              <strong>0930 622 4343</strong>
+            </a>
+          </div>
+          <div>
+            <span>Facebook</span>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+              <strong>Francoiz Davey F Kintanar</strong>
+            </a>
+          </div>
+          <a class="github-button" href="https://github.com/francoizkintanar2007-ship-it" target="_blank" rel="noopener noreferrer" aria-label="Visit Francoiz Davey Kintanar on GitHub">
+            <span>GitHub</span>
+            <strong>View my GitHub profile →</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Francoiz Davey Kintanar</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

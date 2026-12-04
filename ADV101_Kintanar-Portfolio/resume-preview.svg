@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+  <rect width="720" height="900" fill="#f8f8f4"/>
+  <rect x="36" y="36" width="648" height="828" rx="3" fill="#ffffff" stroke="#d8d8d2"/>
+
+  <text x="66" y="88" fill="#151515" font-family="Georgia, serif" font-size="34" font-weight="700">FRANCOIZ DAVEY F. KINTANAR</text>
+  <text x="66" y="118" fill="#555555" font-family="Arial, sans-serif" font-size="13">Location: Barangay, Davao City, Davao del Sur</text>
+  <text x="66" y="140" fill="#555555" font-family="Arial, sans-serif" font-size="13">Contact #: 09306224343</text>
+  <text x="66" y="162" fill="#555555" font-family="Arial, sans-serif" font-size="13">E-mail: francoizdavey2007@gmail.com</text>
+  <clipPath id="portraitClip">
+    <rect x="566" y="46" width="94" height="112" rx="2"/>
+  </clipPath>
+  <image href="profile.jpg" x="566" y="46" width="94" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#portraitClip)"/>
+  <line x1="66" y1="184" x2="654" y2="184" stroke="#777777"/>
+
+  <text x="66" y="216" fill="#151515" font-family="Georgia, serif" font-size="23" font-weight="700">Objective</text>
+  <line x1="66" y1="226" x2="654" y2="226" stroke="#777777"/>
+  <text x="66" y="252" fill="#151515" font-family="Arial, sans-serif" font-size="13">
+    <tspan x="66" dy="0">Dedicated and enthusiastic Bachelor of Science in Information Technology</tspan>
+    <tspan x="66" dy="18">student seeking an opportunity to apply my knowledge, develop new skills,</tspan>
+    <tspan x="66" dy="18">and contribute to company success through hard work and adaptability.</tspan>
+  </text>
+
+  <text x="66" y="330" fill="#151515" font-family="Georgia, serif" font-size="23" font-weight="700">Personal Information</text>
+  <line x1="66" y1="340" x2="654" y2="340" stroke="#777777"/>
+  <g fill="#151515" font-family="Arial, sans-serif" font-size="13">
+    <text x="66" y="366">Age:</text><text x="310" y="366">19 Years Old</text>
+    <text x="66" y="390">Date of Birth:</text><text x="310" y="390">May 15, 2007</text>
+    <text x="66" y="414">Place of Birth:</text><text x="310" y="414">Marfori St., DDF Village, Mandug, Davao City</text>
+    <text x="66" y="438">Gender:</text><text x="310" y="438">Male</text>
+    <text x="66" y="462">Civil Status:</text><text x="310" y="462">Single</text>
+    <text x="66" y="486">Nationality:</text><text x="310" y="486">Filipino</text>
+    <text x="66" y="510">Religion:</text><text x="310" y="510">[Religion]</text>
+    <text x="66" y="534">Height / Weight:</text><text x="310" y="534">5&apos;5&quot; / 51 kg</text>
+    <text x="66" y="558">Language:</text><text x="310" y="558">Filipino and English</text>
+  </g>
+
+  <text x="66" y="600" fill="#151515" font-family="Georgia, serif" font-size="23" font-weight="700">Education</text>
+  <line x1="66" y1="610" x2="654" y2="610" stroke="#777777"/>
+  <g fill="#151515" font-family="Georgia, serif" font-size="14">
+    <text x="66" y="638" font-weight="700">Bachelor of Science in Information Technology</text>
+    <text x="654" y="638" text-anchor="end" font-weight="700">2026 - 2027</text>
+    <text x="66" y="658" font-size="13" font-family="Arial, sans-serif">Holy Cross of Davao College</text>
+    <text x="66" y="688" font-weight="700">Senior High School - CSS</text>
+    <text x="654" y="688" text-anchor="end" font-weight="700">2023 - 2025</text>
+    <text x="66" y="708" font-size="13" font-family="Arial, sans-serif">Pablo Lorenzo National High School</text>
+    <text x="66" y="738" font-weight="700">Junior High School</text>
+    <text x="654" y="738" text-anchor="end" font-weight="700">2019 - 2023</text>
+    <text x="66" y="758" font-size="13" font-family="Arial, sans-serif">Pablo Lorenzo National High School</text>
+    <text x="66" y="788" font-weight="700">Elementary</text>
+    <text x="654" y="788" text-anchor="end" font-weight="700">2013 - 2019</text>
+  </g>
+
+  <text x="66" y="826" fill="#151515" font-family="Georgia, serif" font-size="23" font-weight="700">Skills</text>
+  <line x1="66" y1="836" x2="654" y2="836" stroke="#777777"/>
+  <g fill="#151515" font-family="Arial, sans-serif" font-size="12">
+    <text x="66" y="856">Basic Computer Skills</text>
+    <text x="228" y="856">Communication</text>
+    <text x="364" y="856">Time Management</text>
+    <text x="510" y="856">Problem Solving</text>
+  </g>
+</svg>
