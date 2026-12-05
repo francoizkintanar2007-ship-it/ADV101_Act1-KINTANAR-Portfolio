@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
 :root {
   --ink: #151515;
   --paper: #f7f7f3;
@@ -9,11 +11,11 @@
 
 * {
   box-sizing: border-box;
-  max-width: 100%;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 84px;
   overflow-x: hidden;
 }
 
@@ -37,7 +39,8 @@ a {
 }
 
 .nav {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 30;
   width: 100%;
   height: 84px;
@@ -57,7 +60,6 @@ a {
   font-weight: 700;
   line-height: 1;
   letter-spacing: -2.5px;
-  user-select: none;
 }
 
 .logo span {
@@ -95,7 +97,10 @@ a {
 
 .menu-button {
   display: none;
+  cursor: pointer;
 }
+
+/* HERO */
 
 .hero {
   position: relative;
@@ -107,11 +112,10 @@ a {
   margin: 0 auto;
   padding: 42px clamp(24px, 7vw, 100px);
   display: grid;
-  grid-template-columns: 48px minmax(420px, 1fr) 360px;
+  grid-template-columns: 48px minmax(0, 1fr) 360px;
   align-items: center;
   gap: 20px;
   overflow: hidden;
-  contain: paint;
 }
 
 .hero-index {
@@ -144,9 +148,9 @@ a {
 .hero h1 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(72px, 7.4vw, 104px);
-  line-height: 0.86;
-  letter-spacing: -7px;
+  font-size: clamp(60px, 7vw, 100px);
+  line-height: 0.95;
+  letter-spacing: -6px;
 }
 
 .hero h1 em {
@@ -172,7 +176,8 @@ a {
 }
 
 .hero-portrait {
-  width: 380px;
+  width: 100%;
+  max-width: 380px;
   height: 480px;
   justify-self: end;
   padding: 12px;
@@ -208,6 +213,8 @@ a {
   writing-mode: vertical-rl;
 }
 
+/* SECTION LABELS */
+
 .section-label {
   max-width: 1240px;
   margin: 0 auto 55px;
@@ -226,6 +233,8 @@ a {
   letter-spacing: 2px;
   text-transform: uppercase;
 }
+
+/* ABOUT */
 
 .about,
 .projects,
@@ -286,81 +295,7 @@ a {
   line-height: 1.8;
 }
 
-.journey {
-  max-width: 1100px;
-  margin: 80px auto 0;
-}
-
-.about .journey-heading {
-  margin-bottom: 72px;
-  font-size: clamp(52px, 5.8vw, 76px);
-  line-height: 1;
-}
-
-.journey-list {
-  position: relative;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.journey-list::before {
-  position: absolute;
-  top: 8px;
-  bottom: 8px;
-  left: 117px;
-  width: 1px;
-  background: var(--line);
-  content: "";
-}
-
-.journey-item {
-  position: relative;
-  padding-bottom: 30px;
-  display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
-  column-gap: 40px;
-}
-
-.journey-item:last-child {
-  padding-bottom: 0;
-}
-
-.journey-year {
-  position: relative;
-  padding-top: 3px;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.journey-year::after {
-  position: absolute;
-  top: 5px;
-  right: -12px;
-  width: 9px;
-  height: 9px;
-  border: 2px solid var(--soft);
-  border-radius: 50%;
-  background: var(--ink);
-  content: "";
-}
-
-.journey-copy h3 {
-  margin: 0 0 6px;
-  font-family: Georgia, serif;
-  font-size: 22px;
-}
-
-.journey-copy p {
-  max-width: 700px;
-  margin: 0;
-  color: #666666;
-  font-size: 16px;
-  line-height: 1.8;
-}
+/* SKILLS */
 
 .skills {
   display: flex;
@@ -381,6 +316,8 @@ a {
   color: #ffffff;
   background: var(--ink);
 }
+
+/* PROJECTS */
 
 .project-list {
   display: grid;
@@ -435,67 +372,6 @@ a {
   background: #d2cdc4;
 }
 
-.browser-mockup,
-.identity-mockup {
-  width: 68%;
-  height: 72%;
-  background: var(--paper);
-  box-shadow: 12px 14px 0 rgba(0, 0, 0, 0.10);
-}
-
-.browser-mockup {
-  transform: rotate(-2deg);
-}
-
-.browser-bar {
-  height: 32px;
-  padding-left: 10px;
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  border-bottom: 1px solid #cccccc;
-}
-
-.browser-bar i {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--muted);
-}
-
-.browser-mockup p {
-  margin: 55px 0 0 34px;
-  font-family: Georgia, serif;
-  font-size: 38px;
-  line-height: 1;
-}
-
-.identity-mockup {
-  display: grid;
-  grid-template-columns: 42% 58%;
-  align-items: center;
-  color: #ffffff;
-  background: #171717;
-  transform: rotate(2deg);
-}
-
-.identity-mockup span {
-  width: 90px;
-  height: 90px;
-  margin: auto;
-  display: grid;
-  place-items: center;
-  border: 1px solid #ffffff;
-  border-radius: 50%;
-  font-family: Georgia, serif;
-  font-size: 44px;
-}
-
-.identity-mockup b {
-  font-family: Georgia, serif;
-  font-size: 28px;
-}
-
 .project-info {
   padding-top: 14px;
   display: flex;
@@ -513,6 +389,8 @@ a {
   color: var(--muted);
   font-size: 11px;
 }
+
+/* RESUME */
 
 .resume {
   width: 100%;
@@ -603,6 +481,8 @@ a {
   background: #ffffff;
 }
 
+/* CONTACT */
+
 .contact {
   min-height: 430px;
 }
@@ -659,10 +539,30 @@ a {
   color: #777777;
 }
 
+.github-button {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #cfcfc8;
+}
+
+.github-button strong {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.github-button:hover strong {
+  color: #777777;
+}
+
+/* FOOTER */
+
 footer {
   width: 100%;
-  height: 100px;
-  padding: 0 clamp(24px, 7vw, 110px);
+  min-height: 100px;
+  padding: 20px clamp(24px, 7vw, 110px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -685,9 +585,11 @@ section[id] {
   scroll-margin-top: 84px;
 }
 
+/* RESPONSIVE DESIGN */
+
 @media (max-width: 1050px) {
   .hero {
-    grid-template-columns: 40px minmax(380px, 1fr) 300px;
+    grid-template-columns: 40px minmax(0, 1fr) 300px;
   }
 
   .hero-portrait {
@@ -700,11 +602,11 @@ section[id] {
   }
 
   .hero h1 {
-    font-size: clamp(64px, 8vw, 84px);
+    font-size: clamp(55px, 7vw, 84px);
   }
 
   .hero h1 em {
-    margin-left: 48px;
+    margin-left: 35px;
   }
 }
 
@@ -797,11 +699,13 @@ section[id] {
   }
 
   .hero h1 {
-    font-size: clamp(48px, 15vw, 64px);
+    font-size: clamp(44px, 12vw, 64px);
+    letter-spacing: -3px;
   }
 
   .hero h1 em {
     margin: 4px 0 0;
+    letter-spacing: -3px;
   }
 
   .about,
@@ -831,37 +735,6 @@ section[id] {
 
   .about-copy {
     padding: 32px 0 0;
-  }
-
-  .journey {
-    margin-top: 70px;
-  }
-
-  .about .journey-heading {
-    margin-bottom: 44px;
-    font-size: 48px;
-  }
-
-  .journey-list::before {
-    left: 78px;
-  }
-
-  .journey-item {
-    grid-template-columns: 70px minmax(0, 1fr);
-    column-gap: 24px;
-  }
-
-  .journey-year {
-    font-size: 11px;
-    letter-spacing: 1.5px;
-  }
-
-  .journey-copy h3 {
-    font-size: 19px;
-  }
-
-  .journey-copy p {
-    font-size: 14px;
   }
 
   .project-list {
@@ -895,12 +768,30 @@ section[id] {
     gap: 38px;
   }
 
+  .contact-details div {
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
   footer {
-    height: 100px;
-    padding: 0 24px;
+    min-height: 100px;
+    padding: 20px 24px;
+    gap: 15px;
   }
 
   section[id] {
     scroll-margin-top: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
